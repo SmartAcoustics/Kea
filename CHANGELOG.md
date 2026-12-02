@@ -5,6 +5,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 0.16.0 - 2026-12-02
+
+### Added
+
+- Added a `probes.py`. It includes utilities for probing signals within a Myhdl block or hierarchy of blocks.
+
 ### Removed
 
 - Removed an incorrect docstring in the ethernet framer tests.
